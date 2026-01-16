@@ -41,48 +41,51 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDxwcAIH1GnVAkBIqS1yDXCRV7NM_NP4Lg',
-    appId: '1:836661853742:web:528654736d4d218de969bf',
-    messagingSenderId: '836661853742',
-    projectId: 'my-mobile-app-562f7',
-    authDomain: 'my-mobile-app-562f7.firebaseapp.com',
-    storageBucket: 'my-mobile-app-562f7.firebasestorage.app',
-    measurementId: 'G-191EMJT908',
+    apiKey: 'AIzaSyAykPGQI-Cf37CNRpQFsNO93rbDS0oTN_Q',
+    appId: '1:328925413441:web:c6212d229d6b720eb046c0',
+    messagingSenderId: '328925413441',
+    projectId: 'expense-tracker-app-543e6',
+    authDomain: 'expense-tracker-app-543e6.firebaseapp.com',
+    storageBucket: 'expense-tracker-app-543e6.firebasestorage.app',
+    measurementId: 'G-F8Z4V315TX',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDz4dnGiF7RBRKb2xxyVueYrQ1T06QWXHc',
-    appId: '1:836661853742:android:b35c43284e098acbe969bf',
-    messagingSenderId: '836661853742',
-    projectId: 'my-mobile-app-562f7',
-    storageBucket: 'my-mobile-app-562f7.firebasestorage.app',
+    apiKey: 'AIzaSyA0kKzNk3MkPVqH1pwzyiZ2xgMLgSGLeOI',
+    appId: '1:328925413441:android:336f3619a333a7d0b046c0',
+    messagingSenderId: '328925413441',
+    projectId: 'expense-tracker-app-543e6',
+    storageBucket: 'expense-tracker-app-543e6.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDGAtqlOcmcSQDx_8XfXN_zq3ki2ZGBEkc',
-    appId: '1:836661853742:ios:8e1f4a202939e420e969bf',
-    messagingSenderId: '836661853742',
-    projectId: 'my-mobile-app-562f7',
-    storageBucket: 'my-mobile-app-562f7.firebasestorage.app',
+    apiKey: 'AIzaSyDpBnVdFZTS8pax-BDVISCSsffFrZGZZDQ',
+    appId: '1:328925413441:ios:5c08e515972200c1b046c0',
+    messagingSenderId: '328925413441',
+    projectId: 'expense-tracker-app-543e6',
+    storageBucket: 'expense-tracker-app-543e6.firebasestorage.app',
+    iosClientId: '328925413441-tbrctpfabod8k78pkheaff9d2k9q8g06.apps.googleusercontent.com',
     iosBundleId: 'com.example.myMobileApp',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyDGAtqlOcmcSQDx_8XfXN_zq3ki2ZGBEkc',
-    appId: '1:836661853742:ios:8e1f4a202939e420e969bf',
-    messagingSenderId: '836661853742',
-    projectId: 'my-mobile-app-562f7',
-    storageBucket: 'my-mobile-app-562f7.firebasestorage.app',
+    apiKey: 'AIzaSyDpBnVdFZTS8pax-BDVISCSsffFrZGZZDQ',
+    appId: '1:328925413441:ios:5c08e515972200c1b046c0',
+    messagingSenderId: '328925413441',
+    projectId: 'expense-tracker-app-543e6',
+    storageBucket: 'expense-tracker-app-543e6.firebasestorage.app',
+    iosClientId: '328925413441-tbrctpfabod8k78pkheaff9d2k9q8g06.apps.googleusercontent.com',
     iosBundleId: 'com.example.myMobileApp',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyDxwcAIH1GnVAkBIqS1yDXCRV7NM_NP4Lg',
-    appId: '1:836661853742:web:cdd02f49b768caf6e969bf',
-    messagingSenderId: '836661853742',
-    projectId: 'my-mobile-app-562f7',
-    authDomain: 'my-mobile-app-562f7.firebaseapp.com',
-    storageBucket: 'my-mobile-app-562f7.firebasestorage.app',
-    measurementId: 'G-5CFK9L0MPN',
+    apiKey: 'AIzaSyAykPGQI-Cf37CNRpQFsNO93rbDS0oTN_Q',
+    appId: '1:328925413441:web:2dbd10590203034eb046c0',
+    messagingSenderId: '328925413441',
+    projectId: 'expense-tracker-app-543e6',
+    authDomain: 'expense-tracker-app-543e6.firebaseapp.com',
+    storageBucket: 'expense-tracker-app-543e6.firebasestorage.app',
+    measurementId: 'G-G94NP2KZEN',
   );
+
 }
